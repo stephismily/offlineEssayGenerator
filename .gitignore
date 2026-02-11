@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Virtual Environment
+venv/
+env/
+
+# Model files (optional if too large)
+gpt2_finetuned/
